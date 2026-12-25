@@ -1,6 +1,6 @@
 // Guarda el juego en el teléfono para que abra sin internet.
 // Con internet, busca cambios y quedan listos para la siguiente vez que se abra.
-const CAJA = 'nuditos-1';
+const CAJA = 'nuditos-2';
 const ARCHIVOS = ['./', 'index.html', 'fredoka.woff2', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
